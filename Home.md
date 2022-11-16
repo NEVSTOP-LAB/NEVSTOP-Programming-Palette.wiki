@@ -1,4 +1,3 @@
-# NEVSTOP-Programming-Palette
 
 ## Application Palette
 
