@@ -45,8 +45,6 @@
 
 ![image](https://user-images.githubusercontent.com/8196752/202473732-91b8e4f8-92ad-49f3-9cc8-89723a83f934.png)
 
-## Network Palette
-
 ## JKI Palette
 
 ![image](https://user-images.githubusercontent.com/8196752/202473670-6cf6317c-d185-4fa3-9120-a4eea65f19a4.png)
