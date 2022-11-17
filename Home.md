@@ -1,5 +1,9 @@
 ## Array Palette
 
+![image](https://user-images.githubusercontent.com/8196752/202473193-31fe7cc2-4b56-4517-8c40-2676b032ee1c.png)
+
+- Last Array Element: 数组最后一个元素
+
 ## String Palette
 
 ## Comparison Palette
