@@ -8,6 +8,8 @@
 
 ![image](https://user-images.githubusercontent.com/8196752/202474053-267bc9ec-17b1-40d5-872f-45e0f2ac27a7.png)
 
+- Is UTF-8.vi: 判断是否是UTF-8编码的字符串
+
 ## Comparison Palette
 
 ![image](https://user-images.githubusercontent.com/8196752/202473489-c4efdc1d-881c-472f-ada5-ae8789b2fa10.png)
