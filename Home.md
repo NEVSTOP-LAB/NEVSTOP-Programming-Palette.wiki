@@ -6,7 +6,7 @@
 
 ## String Palette
 
-![image](https://user-images.githubusercontent.com/8196752/202474053-267bc9ec-17b1-40d5-872f-45e0f2ac27a7.png)
+![image](https://user-images.githubusercontent.com/8196752/202894293-c338a267-940a-473e-9aae-ab5d7debcff9.png)
 
 - Is UTF-8.vi: 判断是否是UTF-8编码的字符串
 
