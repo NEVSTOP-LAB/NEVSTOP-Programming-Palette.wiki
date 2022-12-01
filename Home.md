@@ -1,8 +1,9 @@
 ## Array Palette
 
-![image](https://user-images.githubusercontent.com/8196752/202473193-31fe7cc2-4b56-4517-8c40-2676b032ee1c.png)
+![image](https://user-images.githubusercontent.com/8196752/205092243-4304fa93-cd55-4b22-a98d-d51077a2b3e4.png)
 
 - Last Array Element: 数组最后一个元素
+- Not Empty Array: 非空数组
 
 ## String Palette
 
@@ -20,7 +21,7 @@
 
 ## Dialog & Interface Palette
 
-![image](https://user-images.githubusercontent.com/8196752/202474086-26283722-6221-4894-81f8-e0b3cb4c3a27.png)
+![image](https://user-images.githubusercontent.com/8196752/205092610-c6375738-dcbf-4c16-b965-08aa0a6cceda.png)
 
 ## File Palette
 
